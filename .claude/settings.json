@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "Stop": [],
+    "PreToolUse": [],
+    "TaskCompleted": []
+  },
+  "permissions": {
+    "allow": [],
+    "deny": []
+  }
+}
